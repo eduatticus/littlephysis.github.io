@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="eduardo_barron">
+    <meta name="description" content="Ortopedia Pediátrica en Guadalajara, Especialistas en pie plano, displasia de cadera, rodillas en valgo, Fracturas y traumatología infantil, Dr.carlos Brambila, Dra Naomi Cortez">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="any">
+
+    <title>Little physis | Ortopedia Pediátrica en Guadalajara</title>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="header-brand">
+            <img class="logo-banner" src="images/icons/Little Physis_Logotipo Color.png" alt="icon_little-physis">
+        </a>
+                <!--space for burger menu-->
+        <nav>
+            <ul>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="especialidades.html">Especialidades</a></li>
+                <li><a href="casos-menu.html">Casos</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+<section class="index-banner">
+
+    <video class="banner-video" autoplay muted loop playsinline>
+        <source src="/images/videos/medico-1-highlight.mp4" type="video/mp4">
+    </video>
+</section>
+
+        <div class="wrapper">
+            <section class="index-links">
+                <a href="casos-menu.html">
+                    <div class="index-boxlink-square">
+                        <h3>Casos</h3>
+                    </div>
+                </a>
+                <a href="nosotros.html">
+                    <div class="index-boxlink-rectangle">
+                        <h3>Nosotros</h3>
+                    </div>
+                </a>
+                <a href="especialidades.html">
+                    <div class="index-boxlink-square">
+                        <h3>Especialidades</h3>
+                    </div>
+                </a>
+                <a href="pacientitos.html">
+                    <div class="index-boxlink-rectangle">
+                        <h3>Pacientitos</h3>
+                    </div>
+                </a>
+                <a href="saberMas_ini.html">
+                    <div class="index-boxlink-square">
+                        <h3>Saber más</h3>
+                    </div>
+                </a>
+                <a href="contact.html">
+                    <div class="index-boxlink-square">
+                        <h3>Contacto</h3>
+                    </div>
+                </a>
+            </section>
+        </div>
+        <section class="opiniones">
+            <h2 class="title-comments">Opiniones de nuestros pacientes</h2>
+            <div class="contenedor-opiniones" id="opinionContainer">
+            <!-- JS will populate this -->
+            <script>
+                const opiniones = [
+                {
+                    nombre: "Lorena Castillo",
+                    comentario: "Gratamente Agradecida y feliz de ver a mi hija recuperada agradezco infinitamente a Dios por ponerlo en nuestro camino y que sea una persona tan entregada y profesional",
+                    imagen: "images/opinions/opi_1.jpg"
+                },
+                {
+                    nombre: "Gabriela Garcia Flores ",
+                    comentario: "Porque no hay otra forma de decirlo desde el corazon simplemente gracias estoy agradecida con el Dr Carlos Brambilla tanto como el dorctor David que han echo lo mejor que ha estado en sus manos",
+                    imagen: "images/opinions/opi_2.jpg"
+                },
+                {
+                    nombre: "Jessel Guadalupe Mojica",
+                    comentario: "llegamos a donde era! a donde debió ser desde el primer momento, donde se fueron las dudas donde los miedos desaparecieron y gracias a nuestra luz en el camino Dr Carlos Brambila",
+                    imagen: "images/opinions/opi_3.jpg"
+                },
+                {
+                    nombre: "Yazmin G-Bay Fonck",
+                    comentario: "Muchas gracias por su consulta y la atencion brindada y su consultorio hermoso, feliciades Dra Naomy Cortez",
+                    imagen: "images/opinions/opi_4.jpg"
+                },
+                {
+                    nombre: "Lili Rosas ",
+                    comentario: "Recomendada al 100 es muy profesional la Dra Naomy Cortez",
+                    imagen: "images/opinions/opi_5.jpg"
+                },
+                {
+                    nombre: "Iajja Alaniz Arguelles",
+                    comentario: "Muchas Gracias por ser parte del proceso de mi dante. Excelente doctora siempre atenta, paciente con un trato excepcional con los niños",
+                    imagen: "images/opinions/opi_6.jpg"
+                },
+                {
+                    nombre: "Ruth Munguia",
+                    comentario: "El pequeñito Salim esta en las mejores manos, usted es un excelente Doctor! enhorabuena",
+                    imagen: "images/opinions/opi_7.jpg"
+                },
+                {
+                    nombre: "Mago Navarro Hdz",
+                    comentario: "El super héroe de muchos niños, Dios lo bendiga doctor",
+                    imagen: "images/opinions/opi_8.jpg"
+                },
+                {
+                    nombre: "Guillermo Velasco",
+                    comentario: "Siempre lo dire es un angel, que dios le de muchismos años de vida y salud, saludos desde california",
+                    imagen: "images/opinions/opi_9.jpg"
+                },
+                {
+                    nombre: "Ireri Zamudio",
+                    comentario: "Su trato hacia mi hijo fue sumamente gentil, cordial, muy amigable y ante todo esto siempre fue muy profesional. resolvio todas mis dudas. gracias DR. mi hijo hiba asustado y salio muy contento con su consulta",
+                    imagen: "images/opinions/opi_10.jpg"
+                },
+                {
+                    nombre: "Antonio Rodriguez Quezada",
+                    comentario: "Primera vez con el Dr, como papá y yo tmb soy médico buscamos la mejor opción para poner nuestra hija en manos seguras en ocasiones vas con muchas dudas o pensando en diagnósticos muy drástico, Nos dio calma, a Camila le encanto ir con el Dr Gracias nuevamente",
+                    imagen: "images/opinions/opi_11.jpg"
+                },
+                {
+                    nombre: "Lucero Baltazar",
+                    comentario: "Volvería a poner a mi pequeño sin dudarlo en sus manos y las de su equipo",
+                    imagen: "images/opinions/opi_12.jpg"
+                }
+                ];
+            
+                let startIndex = 0;
+                const container = document.getElementById("opinionContainer");
+            
+                function mostrarOpiniones() {
+                  container.innerHTML = ""; // limpiar el contenedor
+            
+                for (let i = 0; i < 3; i++) {
+                    const index = (startIndex + i) % opiniones.length;
+                    const { nombre, comentario, imagen } = opiniones[index];
+            
+                    const div = document.createElement("div");
+                    div.className = "opinion";
+                    div.innerHTML = `
+                    <img src="${imagen}" alt="${nombre}">
+                    <h3>${nombre}</h3>
+                    <p>"${comentario}"</p>
+                    `;
+                    container.appendChild(div);
+                }
+            
+                startIndex = (startIndex + 3) % opiniones.length;
+                }
+            
+                mostrarOpiniones();
+                setInterval(mostrarOpiniones, 8000); // cambiar cada 8 segundos
+            </script>
+            
+            </div>
+        </section>
+        
+        <div class="preguntas">
+            <h2 class="frequentes">Preguntas Frecuentes</h2>
+
+           <div class="faq">
+    <div class="faq-question">¿Cuál es el horario de atención?</div>
+    <div class="faq-answer">El horario de atención es de lunes a viernes de 8:00 a.m. a 6:00 p.m., y los sábados de 9:00 a.m. a 1:00 p.m.</div>
+</div>
+
+<div class="faq">
+    <div class="faq-question">¿Necesito cita previa?</div>
+    <div class="faq-answer">Sí, se recomienda agendar una cita con anticipación para garantizar la disponibilidad y brindar una atención óptima. Puede comunicarse con nosotros vía telefónica o enviar un mensaje por WhatsApp <a href="https://wa.me/523334692013?text=Hola,%20me%20gustaría%20agendar%20una%20cita."
+        target="_blank"
+        class="whatsapp-link">
+        (33) 34-69-2013
+</a></div>
+</div>
+
+<div class="faq">
+    <div class="faq-question">¿Atienden urgencias?</div>
+    <div class="faq-answer">En caso de requerir atención inmediata, puede comunicarse al teléfono de urgencias (33) 34692013. No es necesario ser paciente previo; dependiendo de la valoración, es posible brindar atención en el hospital de su preferencia o en nuestro consultorio.</div>
+</div>
+
+<div class="faq">
+    <div class="faq-question">¿Qué especialidades ofrecen?</div>
+    <div class="faq-answer">Se brinda atención en ortopedia pediátrica y traumatología infantil, incluyendo diagnóstico y tratamiento de pie plano infantil, ultrasonido de cadera, pie equino varo, rodillas en valgo, deformidades angulares de rodilla, anomalías de la marcha, enfermedad de Charcot-Marie-Tooth, alargamiento óseo, displasia del desarrollo de la cadera, tamiz de cadera y discrepancias en la longitud de miembros pélvicos, entre otros padecimientos.</div>
+</div>
+
+<div class="faq">
+    <div class="faq-question">¿Atienden adultos?</div>
+    <div class="faq-answer">La consulta está enfocada exclusivamente en ortopedia pediátrica; no se brinda atención a pacientes adultos. Este enfoque permite ofrecer tratamientos actualizados y altamente especializados para recién nacidos, lactantes, niños y adolescentes, con el objetivo de lograr los mejores resultados clínicos.</div>
+</div>
+
+<div class="faq">
+    <div class="faq-question">¿Dónde se encuentran?</div>
+    <div class="faq-answer">Los consultorios se encuentran ubicados en Blvd. Puerta de Hierro 5150, Torre B, Piso 5, Consultorio 501-B, así como en Av. Nicolás Copérnico 4099, Zapopan, Jal., con la Dra. Naomi Cortez.</div>
+</div>
+            <div class="faq">
+                <div class="faq-question">¿Como puedo Contactarlos?</div>
+                <div class="faq-answer">Puedes enviarnos un correo electrico a: <a href="mailto:contacto@littlephysis.com" class="email-link">
+                contacto@littlephysis.com
+                </a>o al Número Telefónico y WhatsApp<a href="https://wa.me/523334692013?text=Hola,%20me%20gustaría%20agendar%20una%20cita."
+                    target="_blank"
+                    class="whatsapp-link">
+                    (33) 34-69-2013
+            </a></div>
+            </div>
+        </div>
+        <!--newslatter ini-->
+    <section class="news-section">
+        <div class="container-news">
+            <h2 class="section-title-news">Últimas Noticias</h2>
+
+            <!-- News Item -->
+            <div class="news-item">
+            <div class="news-image">
+                <img src="images/newsletter/news_3.jpg" alt="Noticia__little-physis">
+            </div>
+            <div class="news-content">
+                <h3 class="news-title">Nuevo Sitio web </h3>
+            <p class="news-text">
+                Nos complace presentar nuestro nuevo sitio web, donde podrá encontrar toda la información sobre nuestra clínica de especialidades pediátricas Little Physis. A través de este medio, podrá mantenerse al tanto de nuestros eventos y novedades, así como establecer contacto directo con nuestro equipo. </p>
+            </div>
+            </div>
+        
+            <!-- News Item -->
+            <div class="news-item">
+            <div class="news-image">
+                <img src="images/newsletter/news_2.jpg" alt="Noticia_little-physis 2">
+            </div>
+            <div class="news-content">
+                <h3 class="news-title">¿Es normal que mi hij@ se fracture? </h3>
+            <p class="news-text">
+                Durante la adolescencia, los huesos experimentan un crecimiento acelerado 🦴, lo que puede incrementar su susceptibilidad a lesiones. Por ello, la presencia de fracturas en esta etapa puede ser relativamente frecuente; sin embargo, no siempre debe considerarse normal.
+                Se recomienda prestar atención en los siguientes casos: fracturas ocasionadas por caídas leves, antecedentes de dos o más fracturas antes de los 10 años o presencia de fracturas en la columna vertebral.</p>
+            </div>
+            </div>
+        
+            <!-- Another News Item -->
+            <div class="news-item">
+            <div class="news-image">
+                <img src="images/newsletter/news_1.jpg" alt="Noticia_little-physis 3">
+            </div>
+            <div class="news-content">
+                <h3 class="news-title"> Día Mundial de la Salud</h3>
+            <p class="news-text">
+                El 7 de abril se conmemora el Día Mundial de la Salud, una fecha oportuna para recordar que el crecimiento saludable no depende únicamente de factores fortuitos, sino también de la observación, el acompañamiento y la atención constante por parte de la familia y los profesionales de la salud.
+            </p>
+            </div>
+            </div>
+        </div>
+        </section>
+        
+        
+        <!--newslatter end-->
+
+<script>
+const faqs = document.querySelectorAll(".faq");
+    faqs.forEach(faq => {
+    faq.querySelector(".faq-question").addEventListener("click", () => {
+    faq.classList.toggle("open");
+});
+    });
+</script>
+        
+        
+    </main>
+
+<footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>Little Physis</h3>
+                <p class="text-footer">Especialistas en ortopedia pediátrica.<p>Dedicados al bienestar y desarrollo saludable de tus hijos.</p></p>
+                <img class="foot_logo" src="images/icons/Little Physis_Logotipo Color.png" alt="">
+            </div>
+    
+<div class="footer-links">
+    <h4>Dr. Carlos Brambila Botello</h4>
+
+    <!-- User Profile Image -->
+    <img class="profile-img" src="images/media_icons/icon_doc-1.jpg" alt="Perfil medico pediatra 1">
+
+    <ul class="social-icons">
+        <li>
+            <a href="https://www.facebook.com/traumatologiaortopediapediatrica" target="_blank">
+                <img src="images/media_icons/facebook.png" alt="Facebook Icon">
+            </a>
+        </li>
+        <li>
+            <a href="https://www.instagram.com/dr.carlosbrambila/" target="_blank">
+                <img src="images/media_icons/instagram.png" alt="Instagram Icon">
+            </a>
+        </li>
+        <li>
+            <a href="https://wa.me/523334692013" target="_blank">
+                <img src="images/media_icons/whats.png" alt="WhatsApp Icon">
+            </a>
+        </li>
+    </ul>
+    <div>
+<p class="phone_link"><img class="phone_mail_icon" src="images/icons/phone_115265.svg" alt="phone_icon"> (33) 20-20-0904</p>
+        
+        
+    </div>
+
+<a href="https://share.google/7FzNVZGHDVQjDpVUp"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="map-link">
+    <br>
+    <img class="ubicanos_icon" src="images/icons/google_map_location_logo_icon_159350.svg" alt="ubicanos_button">
+</a>
+                    <p>
+    Blvd. Puerta de Hierro 5150 Torre B<br>
+                    Piso 5. Consultorio 501-B<br>
+                    Zapopan, Jal
+</p>
+</div>
+
+
+<!-- Duplicated section below -->
+<div class="footer-links">
+    <h4>Dra. Naomi Cortez</h4>
+
+    <!-- User Profile Image -->
+    <img class="profile-img" src="images/media_icons/icon_doc-2.jpg" alt="Perfil medico pediatra 2">
+
+    <ul class="social-icons">
+        <li>
+            <a href="https://www.facebook.com/dranaomicortezortopedista" target="_blank">
+                <img src="images/media_icons/facebook.png" alt="Facebook Icon">
+            </a>
+        </li>
+        <li>
+            <a href="https://www.instagram.com/dra.naocortez/" target="_blank">
+                <img src="images/media_icons/instagram.png" alt="Instagram Icon dra.nao cortez">
+            </a>
+        </li>
+        <li>
+            <a href="https://wa.me/523310984044" target="_blank">
+                <img src="images/media_icons/whats.png" alt="WhatsApp Icon">
+            </a>
+        </li>
+    </ul>
+<p class="phone_link"><img class="phone_mail_icon" src="images/icons/phone_115265.svg" alt="phone_icon"> (33) 31-09-9130</p>
+                <p><img class="email_link" src="images/icons/Email_30017.ico" alt=""> <a href="mailto:dranao.cortez@gmail.com" class="email-link">
+                dranao.cortez@gmail.com
+                </a></p>
+<a href="https://share.google/ii8g7LiDQfLzUEiNl"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="map-link">
+    <br>
+    <img class="ubicanos_icon" src="images/icons/google_map_location_logo_icon_159350.svg" alt="ubicanos_button">
+</a>
+    <p>
+        Av. Nicolás Copérnico 4099, Zapopan, Jal.
+    </p>
+</div>
+
+    
+            <div class="footer-contact">
+                <h4 class="footer-links-c">Contacto</h4>
+                <br>
+                <p class="phone_link"><img class="phone_mail_icon" src="images/icons/phone_115265.svg" alt="phone_icon"> (33) 34-69-2013</p>
+                <br>
+                <p><img class="email_link" src="images/icons/Email_30017.ico" alt=""> <a href="mailto:contacto@littlephysis.com" class="email-link">
+                contacto@littlephysis.com
+                </a></p>
+            </div>
+        </div>
+    <div class="footer-bottom">
+    <p>&copy; 2026 Little Physis. Todos los derechos reservados.</p>
+</div>
+</footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const burger = document.querySelector(".burger");
+            const nav = document.querySelector("header nav");
+
+            burger.addEventListener("click", () => {
+                nav.classList.toggle("show");
+                const expanded = burger.getAttribute("aria-expanded") === "true" || false;
+                burger.setAttribute("aria-expanded", !expanded);
+            });
+        });
+    </script>
+</body>
+</html>
